@@ -13,7 +13,7 @@ This project is a yoga and wellness website designed with a clean layout, attrac
 
 ## Website Preview
 
-![Yoga Website](yoga-website.webp)
+![Yoga Website](yoga.png)
 
 ## Features
 
